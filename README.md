@@ -16,23 +16,23 @@ ORIVEX surge como un proyecto integral de ingeniería de software orientado a di
 - **Tres niveles de dificultad integrados en la nave:** selección entre `Licen-L1` (`1.00×`), `Maes-M2` (`1.20×`) y `Docto-D3` (`1.40×`), además de personalización de color (`Azul`, `Verde`, `Naranja`), nombre de piloto y nombre de nave.
 - **Paleta dinámica adaptativa y marcos HUD dedicados:** el color elegido por el jugador reasigna automáticamente el marco HUD (`hud_azul.jpg`, `hud_verde.jpg`, `hud_naranja.jpg`) y los colores de chatarra, piezas y power-ups para garantizar legibilidad constante.
 - **Power-Ups contextuales con micro-retos en panel derecho:**
-  - *Intangibilidad (`12 s`):* escudo energético con inmunidad total mientras se resuelve un puzzle interactivo de conexión de cables para instalar `+1` módulo.
-  - *Armamento defensivo (`10 s`):* cámara lenta en la nave (`0.30×`), munición ilimitada (`A`/`D` para fijar blanco, `ENTER`/`W`/clic derecho para disparar) y generación de amenazas cada `2.0 s` para destruir objetivos e instalar `+1` módulo.
+  - _Intangibilidad (`12 s`):_ escudo energético con inmunidad total mientras se resuelve un puzzle interactivo de conexión de cables para instalar `+1` módulo.
+  - _Armamento defensivo (`10 s`):_ cámara lenta en la nave (`0.30×`), munición ilimitada (`A`/`D` para fijar blanco, `ENTER`/`W`/clic derecho para disparar) y generación de amenazas cada `2.0 s` para destruir objetivos e instalar `+1` módulo.
 - **Sistema de integridad y recuperación:** `3/3` niveles de integridad con degradación progresiva (pérdida de guía visual en `2/3`, contracción orbital en `1/3` y explosión de `2.0 s` en `0/3`), recuperables mediante Piezas B.
 - **Flujo completo de experiencia:** portada, menú de hangar con récords por modelo, introducción narrativa de 3 bitácoras, tutorial interactivo de 4 páginas con entrada orbital Bézier C¹, pausa integrada en el panel derecho con deslizadores independientes de Música y SFX, y pantallas de Victoria y Derrota.
 - **Persistencia local y audio normalizado:** guardado atómico en JSON (`%APPDATA%/ORIVEX/save.json`) y catálogo de 13 archivos de audio (2 pistas musicales + 11 efectos) normalizados a `-16.0 dBFS` con modo nulo tolerante a fallos.
 
 ## 2. Stack tecnológico
 
-| Tecnología | Versión | Propósito |
-| :---- | :---- | :---- |
-| Python | 3.12.10 | Lenguaje principal de programación (lógica de dominio, presentación, pruebas y herramientas) |
-| Pygame | 2.6.1 | Renderizado 2D, ventana redimensionable, bucle de eventos, sprites y subsistema de audio (`mixer`) |
-| NumPy | 2.x | Procesamiento y medición de niveles RMS/Peak de audio en herramientas de normalización |
-| PyInstaller | 6.22.3 | Empaquetado de ejecutables standalone para Windows (`--onedir` y `--onefile`) |
-| FFmpeg | Sistema | Normalización offline de sonoridad (`-16.0 dBFS` + limitador de pico `-1.0 dBFS`) |
-| JSON (`save.json` / `manifest.json`) | Estándar | Persistencia local de configuración/récords y manifiesto de recortes de spritesheets |
-| `unittest` | Biblioteca estándar | Suite de pruebas unitarias de dominio, renderizado, audio y flujo de escenas |
+| Tecnología                           | Versión             | Propósito                                                                                          |
+| :----------------------------------- | :------------------ | :------------------------------------------------------------------------------------------------- |
+| Python                               | 3.12.10             | Lenguaje principal de programación (lógica de dominio, presentación, pruebas y herramientas)       |
+| Pygame                               | 2.6.1               | Renderizado 2D, ventana redimensionable, bucle de eventos, sprites y subsistema de audio (`mixer`) |
+| NumPy                                | 2.x                 | Procesamiento y medición de niveles RMS/Peak de audio en herramientas de normalización             |
+| PyInstaller                          | 6.22.3              | Empaquetado de ejecutables standalone para Windows (`--onedir` y `--onefile`)                      |
+| FFmpeg                               | Sistema             | Normalización offline de sonoridad (`-16.0 dBFS` + limitador de pico `-1.0 dBFS`)                  |
+| JSON (`save.json` / `manifest.json`) | Estándar            | Persistencia local de configuración/récords y manifiesto de recortes de spritesheets               |
+| `unittest`                           | Biblioteca estándar | Suite de pruebas unitarias de dominio, renderizado, audio y flujo de escenas                       |
 
 ## 3. Arquitectura del sistema
 
@@ -111,17 +111,15 @@ python tools/build_executable.py --onefile
 
 ### 5.1. Interfaces del sistema
 
-> *Nota: reemplazar o ampliar las rutas según las capturas finales que se suban al repositorio.*
-
-- **Portada:** `assets/portada.jpeg`
+- **Portada:** `assets/pantalladeinicio.jpeg`
 - **Escenario orbital y HUD táctico:** partida activa con marcos dinámicos (`assets/hud_azul.jpg`, `assets/hud_verde.jpg`, `assets/hud_naranja.jpg`), panel de integridad/módulos y minijuegos en vivo.
 - **Victoria y Derrota:** `assets/victory.png` y `assets/gameoverscreen.png`.
 
 ### 5.2. Acceso al producto
 
 - **Ejecutable standalone Windows (`--onefile`):** `dist/ORIVEX.exe` (~61.6 MB, listo para distribución en GitHub Releases).
-- **Enlace de GitHub Releases:** `[Por completar: URL de la release en GitHub]`
-- **Video / Tráiler demostrativo:** `[Por completar: URL del tráiler]`
+- **Enlace de GitHub Releases:** https://github.com/devHamialco/Orivex-Protocolo-de-retorno/releases/tag/v1.0.0
+- **Video / Tráiler demostrativo:** https://youtu.be/OPRXGBv1zuQ
 
 ## 6. Estado del proyecto
 
@@ -140,23 +138,22 @@ python tools/build_executable.py --onefile
 - [Documentación Integral de Ingeniería Implementada](docs/documentacion_integral.md)
 - [Game Design Document (GDD)](docs/GDD.md)
 - [Especificación de Diseño Técnico (SDD v1.1)](docs/SDDv1.md)
-- [Presentación del proyecto](docs/Presentacion.pdf) *(por adjuntar si aplica)*
-- [Portafolio personal](https://por-completar) *(por completar)*
+- [Portafolio personal](https://por-completar) _(por completar)_
 
 ## 8. Contexto académico
 
-| Información | Detalles |
-| :---- | :---- |
-| Institución | Universidad Autónoma de Occidente |
-| Programa educativo | Ingeniería de Software |
-| Asignatura | `[Por completar: Nombre de la materia]` |
-| Asesor académico | `[Por completar: Nombre del docente]` |
-| Periodo | `[Por completar: Semestre y año]` |
+| Información        | Detalles                             |
+| :----------------- | :----------------------------------- |
+| Institución        | Universidad Autónoma de Occidente    |
+| Programa educativo | Ingeniería de Software               |
+| Asignatura         | Diseño y programación de videojuegos |
+| Asesor académico   | Walter Abraham Bernal Diaz           |
+| Periodo            | Agosto-Diciembre 2026                |
 
 ## 9. Autoría y contribuciones
 
-| Integrante | Rol | Contribuciones |
-| :---- | :---- | :---- |
+| Integrante                     | Rol                                                                 | Contribuciones                                                                                                                                                                                                           |
+| :----------------------------- | :------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Hadasa Miriam Alanis Contreras | Desarrolladora principal / Diseño de juego e ingeniería de software | Diseño conceptual y mecánico, dirección artística y assets, implementación de arquitectura por capas en Python/Pygame, sesiones de playtesting, normalización de audio, documentación técnica y empaquetado distribuible |
 
 ## 10. Licencia
