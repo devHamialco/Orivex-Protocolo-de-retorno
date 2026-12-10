@@ -1,0 +1,34 @@
+# Bytecode y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Artefactos de compilación (PyInstaller)
+build/
+dist/
+*.spec
+
+# Datos locales de sesión y partidas guardadas
+user_data/
+*.corrupt-*.json
+
+# Temporales de audio y logs
+.norm_*
+*.log
+
+# Editores e IDEs
+.vscode/
+.idea/
+
+# Sistema operativo
+desktop.ini
+.DS_Store
+Thumbs.db
