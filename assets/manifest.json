@@ -1,0 +1,53 @@
+{
+  "ships": {
+    "Licen-L1": {"file": "player.png", "rect": [50, 16, 141, 232], "bg_colorkey": [16, 24, 32]},
+    "Maes-M2": {"file": "player.png", "rect": [269, 14, 187, 238], "bg_colorkey": [16, 24, 32]},
+    "Docto-D3": {"file": "player.png", "rect": [507, 16, 187, 244], "bg_colorkey": [16, 24, 32]}
+  },
+  "intro_ships_12": {
+    "Licen-L1": {"file": "spriteintro1-2.png", "rect": [108, 267, 508, 306]},
+    "Maes-M2": {"file": "spriteintro1-2.png", "rect": [795, 263, 535, 323]},
+    "Docto-D3": {"file": "spriteintro1-2.png", "rect": [1507, 267, 559, 318]}
+  },
+  "intro_ships_3": {
+    "Licen-L1": {"file": "spriteintro3.png", "rect": [75, 226, 506, 373]},
+    "Maes-M2": {"file": "spriteintro3.png", "rect": [817, 220, 504, 362]},
+    "Docto-D3": {"file": "spriteintro3.png", "rect": [1521, 220, 565, 394]}
+  },
+  "objects": {
+    "debris_0": {"file": "obstaculos-powers.png", "rect": [128, 282, 257, 172]},
+    "debris_1": {"file": "obstaculos-powers.png", "rect": [523, 233, 240, 214]},
+    "debris_2": {"file": "obstaculos-powers.png", "rect": [877, 280, 274, 151]},
+    "debris_3": {"file": "obstaculos-powers.png", "rect": [1283, 289, 278, 129]},
+    "debris_4": {"file": "obstaculos-powers.png", "rect": [1642, 271, 238, 155]},
+    "missile": {"file": "obstaculos-powers.png", "rect": [93, 45, 317, 160]},
+    "piece_a": {"file": "obstaculos-powers.png", "rect": [125, 528, 145, 143]},
+    "piece_b": {"file": "obstaculos-powers.png", "rect": [415, 533, 144, 138]}
+  },
+  "planet": {
+    "file": "Planeta pixelado rojo y gris.png",
+    "rect": [404, 35, 869, 867]
+  },
+  "emblem": {
+    "file": "emblema.png",
+    "rect": [148, 120, 1241, 807]
+  },
+  "buttons": {
+    "icon_play": {"file": "botones.png", "rect": [110, 109, 204, 205]},
+    "icon_pause": {"file": "botones.png", "rect": [367, 108, 202, 206]},
+    "icon_stop": {"file": "botones.png", "rect": [620, 109, 200, 204]},
+    "icon_skip": {"file": "botones.png", "rect": [868, 108, 201, 205]},
+    "icon_back": {"file": "botones.png", "rect": [1117, 109, 201, 204]},
+    "icon_retry": {"file": "botones.png", "rect": [1366, 109, 200, 205]},
+    "icon_shuffle": {"file": "botones.png", "rect": [1614, 109, 202, 205]},
+    "icon_settings": {"file": "botones.png", "rect": [1863, 109, 202, 205]},
+    "icon_audio_on": {"file": "botones.png", "rect": [107, 400, 207, 206]},
+    "icon_audio_off": {"file": "botones.png", "rect": [366, 400, 203, 206]},
+    "icon_plus": {"file": "botones.png", "rect": [618, 401, 201, 205]},
+    "icon_minus": {"file": "botones.png", "rect": [868, 400, 201, 205]},
+    "icon_fullscreen": {"file": "botones.png", "rect": [1119, 399, 201, 206]},
+    "icon_windowed": {"file": "botones.png", "rect": [1368, 400, 200, 205]},
+    "icon_info": {"file": "botones.png", "rect": [1615, 400, 201, 205]},
+    "icon_help": {"file": "botones.png", "rect": [1863, 401, 201, 205]}
+  }
+}
